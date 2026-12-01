@@ -1,0 +1,32 @@
+{
+  "ces_commonvoice": {
+    "index": 0,
+    "language": "ces",
+    "corpus": "commonvoice"
+  },
+  "cmn_fleurs": {
+    "index": 1,
+    "language": "cmn",
+    "corpus": "fleurs"
+  },
+  "nan_commonvoice": {
+    "index": 2,
+    "language": "nan",
+    "corpus": "commonvoice"
+  },
+  "pol_M-AILABS": {
+    "index": 3,
+    "language": "pol",
+    "corpus": "M-AILABS"
+  },
+  "ron_fleurs": {
+    "index": 4,
+    "language": "ron",
+    "corpus": "fleurs"
+  },
+  "spa_voxforge": {
+    "index": 5,
+    "language": "spa",
+    "corpus": "voxforge"
+  }
+}

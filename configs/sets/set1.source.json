@@ -1,0 +1,37 @@
+{
+  "name": "set1",
+  "source_revision": "3f855b3b3d148b5d9b7e77cc659e187c21019667",
+  "logical_audio_seconds": 50.2,
+  "groups": [
+    {
+      "language": "ces",
+      "corpus": "commonvoice",
+      "directory_glob": "commonvoice/ces"
+    },
+    {
+      "language": "cmn",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/cmn"
+    },
+    {
+      "language": "nan",
+      "corpus": "commonvoice",
+      "directory_glob": "commonvoice/nan"
+    },
+    {
+      "language": "pol",
+      "corpus": "M-AILABS",
+      "directory_glob": "M-AILABS/pol"
+    },
+    {
+      "language": "ron",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/ron"
+    },
+    {
+      "language": "spa",
+      "corpus": "voxforge",
+      "directory_glob": "voxforge/spa"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+ "method": "CAGrad",
+ "algorithm": "cagrad",
+ "cagrad_c": null,
+ "cagrad_rescale": 1
+}

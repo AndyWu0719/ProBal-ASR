@@ -1,0 +1,32 @@
+{
+  "deu_voxforge": {
+    "index": 0,
+    "language": "deu",
+    "corpus": "voxforge"
+  },
+  "eng_voxforge": {
+    "index": 1,
+    "language": "eng",
+    "corpus": "voxforge"
+  },
+  "heb_fleurs": {
+    "index": 2,
+    "language": "heb",
+    "corpus": "fleurs"
+  },
+  "jpn_fleurs": {
+    "index": 3,
+    "language": "jpn",
+    "corpus": "fleurs"
+  },
+  "rus_fleurs": {
+    "index": 4,
+    "language": "rus",
+    "corpus": "fleurs"
+  },
+  "spa_fleurs": {
+    "index": 5,
+    "language": "spa",
+    "corpus": "fleurs"
+  }
+}

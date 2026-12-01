@@ -1,0 +1,66 @@
+{
+  "name": "set2",
+  "groups": [
+    {
+      "id": "eng_LAD",
+      "language": "eng",
+      "corpus": "LAD",
+      "group_index": 0,
+      "paper_corpus": "LAD"
+    },
+    {
+      "id": "fas_commonvoice",
+      "language": "fas",
+      "corpus": "commonvoice",
+      "group_index": 1,
+      "paper_corpus": "commonvoice"
+    },
+    {
+      "id": "hrv_fleurs",
+      "language": "hrv",
+      "corpus": "fleurs",
+      "group_index": 2,
+      "paper_corpus": "fleurs"
+    },
+    {
+      "id": "ita_fleurs",
+      "language": "ita",
+      "corpus": "fleurs",
+      "group_index": 3,
+      "paper_corpus": "fleurs"
+    },
+    {
+      "id": "slk_fleurs",
+      "language": "slk",
+      "corpus": "fleurs",
+      "group_index": 4,
+      "paper_corpus": "fleurs"
+    },
+    {
+      "id": "yue_fleurs",
+      "language": "yue",
+      "corpus": "fleurs",
+      "group_index": 5,
+      "paper_corpus": "fleurs"
+    }
+  ],
+  "logical_audio_seconds": 48.6,
+  "execution_audio_seconds": 48.6,
+  "logical_batches_per_update": 6,
+  "train_split": "D_fit",
+  "manifests": {
+    "D_fit": "${PROBAL_DATA_ROOT}/manifests/set2/D_fit.jsonl",
+    "dev": "${PROBAL_DATA_ROOT}/manifests/set2/dev.jsonl",
+    "test": "${PROBAL_DATA_ROOT}/manifests/set2/test.jsonl"
+  },
+  "split_counts": {
+    "D_fit": 2279,
+    "dev": 452,
+    "test": 447
+  },
+  "tokens": "${PROBAL_DATA_ROOT}/manifests/set2/tokens.txt",
+  "nlsyms": "${PROBAL_DATA_ROOT}/manifests/set2/nlsyms.txt",
+  "group_map": "${PROBAL_DATA_ROOT}/manifests/set2/group_map.json",
+  "vocabulary_size": 1526,
+  "manifest_version": "set2-v1-dedup"
+}

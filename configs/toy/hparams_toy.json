@@ -1,0 +1,38 @@
+{
+ "_comment": "TOY VALUES to check that the pipeline runs end to end. They are not tuned and are not the values behind the reported results.",
+ "common": {
+  "lr": 2e-05,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "lr_schedule": [
+   {
+    "until": 2,
+    "kind": "linear",
+    "from": 1e-06,
+    "to": 2e-05
+   },
+   {
+    "until": 4000,
+    "kind": "const",
+    "value": 2e-05
+   }
+  ]
+ },
+ "S5": {
+  "xi_lr": 0.01,
+  "gamma": 0.0
+ },
+ "M2": {
+  "eta_q": 1e-06,
+  "alpha": 0.5
+ },
+ "CAGrad": {
+  "cagrad_c": 0.5
+ },
+ "MAFA": {
+  "mafa": {
+   "alpha": 0.1,
+   "task_lr": 0.01
+  }
+ }
+}

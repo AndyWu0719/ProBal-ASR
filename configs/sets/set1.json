@@ -1,0 +1,61 @@
+{
+  "name": "set1",
+  "groups": [
+    {
+      "id": "ces_commonvoice",
+      "language": "ces",
+      "corpus": "commonvoice",
+      "group_index": 0
+    },
+    {
+      "id": "cmn_fleurs",
+      "language": "cmn",
+      "corpus": "fleurs",
+      "group_index": 1
+    },
+    {
+      "id": "nan_commonvoice",
+      "language": "nan",
+      "corpus": "commonvoice",
+      "group_index": 2
+    },
+    {
+      "id": "pol_M-AILABS",
+      "language": "pol",
+      "corpus": "M-AILABS",
+      "group_index": 3
+    },
+    {
+      "id": "ron_fleurs",
+      "language": "ron",
+      "corpus": "fleurs",
+      "group_index": 4
+    },
+    {
+      "id": "spa_voxforge",
+      "language": "spa",
+      "corpus": "voxforge",
+      "group_index": 5
+    }
+  ],
+  "logical_audio_seconds": 50.2,
+  "execution_audio_seconds": 50.2,
+  "logical_batches_per_update": 6,
+  "train_split": "D_fit",
+  "manifests": {
+    "D_fit": "${PROBAL_DATA_ROOT}/manifests/set1/D_fit.jsonl",
+    "C_control": "${PROBAL_DATA_ROOT}/manifests/set1/C_control.jsonl",
+    "dev": "${PROBAL_DATA_ROOT}/manifests/set1/dev.jsonl",
+    "test": "${PROBAL_DATA_ROOT}/manifests/set1/test.jsonl"
+  },
+  "split_counts": {
+    "D_fit": 3075,
+    "C_control": 762,
+    "dev": 651,
+    "test": 621
+  },
+  "tokens": "${PROBAL_DATA_ROOT}/manifests/set1/tokens.txt",
+  "group_map": "${PROBAL_DATA_ROOT}/manifests/set1/group_map.json",
+  "nlsyms": "${PROBAL_DATA_ROOT}/manifests/set1/nlsyms.txt",
+  "vocabulary_size": 2405
+}

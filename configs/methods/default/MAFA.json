@@ -1,0 +1,8 @@
+{
+ "method": "MAFA",
+ "algorithm": "mafa",
+ "mafa": {
+  "alpha": null,
+  "task_lr": null
+ }
+}

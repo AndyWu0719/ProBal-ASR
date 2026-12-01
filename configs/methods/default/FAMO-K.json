@@ -1,0 +1,8 @@
+{
+  "method": "S5",
+  "algorithm": "legacy",
+  "feedback_mode": "independent_k",
+  "xi_lr": null,
+  "gamma": null,
+  "feedback_k": 4
+}

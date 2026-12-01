@@ -1,0 +1,4 @@
+# torch cu121 wheels from https://download.pytorch.org/whl/cu121 (installed --no-deps; wheels bundle CUDA libs)
+# source: repo env/pip-requirements-torch.txt sha256 500da16122bc23b9871ff0b1e8498b8e3db4a1f71add4ddd8d5f2ea67eb0a0d6
+torch==2.1.2+cu121
+torchaudio==2.1.2+cu121

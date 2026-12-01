@@ -1,0 +1,203 @@
+{
+  "id": "default",
+  "constraints": {
+    "precision": {
+      "equals": "FP32"
+    },
+    "logical_batches_per_update": {
+      "equals": 6
+    },
+    "loss_divisor": {
+      "equals": 4
+    },
+    "logical_audio_seconds": {
+      "one_of": [
+        50.2,
+        48.6,
+        54.8,
+        47.9
+      ]
+    },
+    "execution_audio_seconds": {
+      "one_of": [
+        50.2,
+        48.6,
+        54.8,
+        47.9
+      ]
+    },
+    "grad_clip": {
+      "min_exclusive": 0
+    },
+    "weight_decay": {
+      "min": 0
+    },
+    "lr": {
+      "min_exclusive": 0
+    },
+    "schedule": {
+      "equals": "piecewise_linear"
+    },
+    "model_adam_betas": {
+      "equals": [
+        0.9,
+        0.999
+      ]
+    },
+    "model_adam_eps": {
+      "equals": 1e-08
+    },
+    "xi_adam_betas": {
+      "equals": [
+        0.9,
+        0.999
+      ]
+    },
+    "xi_adam_eps": {
+      "equals": 1e-08
+    },
+    "eps": {
+      "equals": 1e-08
+    },
+    "seed": {
+      "min": 0
+    },
+    "method": {
+      "one_of": [
+        "M0",
+        "M2",
+        "FrozenLogits",
+        "S5",
+        "CAGrad",
+        "MAFA"
+      ]
+    },
+    "steps": {
+      "min": 1
+    },
+    "supplement_family": {
+      "one_of": [
+        "mms_set1",
+        "xlsr_set1",
+        "xlsr_set5",
+        "mms_set5",
+        "mms_set2",
+        "mms_set3",
+        "mms_set4",
+        "xlsr_set2",
+        "xlsr_set3",
+        "xlsr_set4"
+      ]
+    },
+    "gradient_bank_device": {
+      "one_of": [
+        "gpu",
+        "cpu"
+      ],
+      "default": "gpu"
+    }
+  },
+  "numerics": {
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "matmul_tf32": true,
+    "cudnn_tf32": true
+  },
+  "randomness": "explicit_overrides",
+  "max_steps": 12000,
+  "method_constraints": {
+    "S5": {
+      "xi_lr": {
+        "min_exclusive": 0
+      },
+      "gamma": {
+        "min": 0
+      }
+    },
+    "M2": {
+      "eta_q": {
+        "min": 0
+      },
+      "alpha": {
+        "min_exclusive": 0
+      },
+      "rho": {
+        "equals": 0,
+        "default": 0
+      }
+    },
+    "CAGrad": {
+      "cagrad_c": {
+        "min": 0,
+        "max_exclusive": 1
+      },
+      "cagrad_rescale": {
+        "equals": 1,
+        "default": 1
+      }
+    },
+    "MAFA": {
+      "mafa.alpha": {
+        "min": 0
+      },
+      "mafa.task_lr": {
+        "min_exclusive": 0
+      }
+    }
+  },
+  "feedback_modes": [
+    "eval",
+    "independent_k",
+    "fresh_paired"
+  ],
+  "note": "Generic protocol: structure and numerical settings only; no hyper-parameter value is fixed here.",
+  "mechanism": {
+    "fresh_paired": true,
+    "feedback_noise_versions": [
+      "mech_noise_v1"
+    ],
+    "static_q": true,
+    "groups": [
+      "ces_commonvoice",
+      "cmn_fleurs",
+      "nan_commonvoice",
+      "pol_M-AILABS",
+      "ron_fleurs",
+      "spa_voxforge"
+    ]
+  },
+  "shadow": {
+    "every": [
+      10,
+      50
+    ],
+    "k": [
+      4
+    ],
+    "modes": [
+      "coupled",
+      "independent"
+    ]
+  },
+  "randomness_strengths": [
+    0,
+    1
+  ],
+  "extension": {
+    "methods": [
+      "M0",
+      "M2"
+    ],
+    "start_step": 4000,
+    "steps": 4900,
+    "allowed_config_differences": [
+      "run_id",
+      "config_id",
+      "output_dir",
+      "steps",
+      "protocol_file",
+      "parent_full_state",
+      "start_step"
+    ]
+  }
+}

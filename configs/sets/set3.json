@@ -1,0 +1,66 @@
+{
+  "name": "set3",
+  "groups": [
+    {
+      "id": "khm_fleurs",
+      "language": "khm",
+      "corpus": "fleurs",
+      "group_index": 0,
+      "paper_corpus": "fleurs"
+    },
+    {
+      "id": "kmr_commonvoice",
+      "language": "kmr",
+      "corpus": "commonvoice",
+      "group_index": 1,
+      "paper_corpus": "commonvoice"
+    },
+    {
+      "id": "kor_fleurs",
+      "language": "kor",
+      "corpus": "fleurs",
+      "group_index": 2,
+      "paper_corpus": "fleurs"
+    },
+    {
+      "id": "nbl_nchlt",
+      "language": "nbl",
+      "corpus": "nchlt",
+      "group_index": 3,
+      "paper_corpus": "nchlt"
+    },
+    {
+      "id": "nno_commonvoice",
+      "language": "nno",
+      "corpus": "commonvoice",
+      "group_index": 4,
+      "paper_corpus": "commonvoice"
+    },
+    {
+      "id": "tat_commonvoice",
+      "language": "tat",
+      "corpus": "commonvoice",
+      "group_index": 5,
+      "paper_corpus": "commonvoice"
+    }
+  ],
+  "logical_audio_seconds": 54.8,
+  "execution_audio_seconds": 54.8,
+  "logical_batches_per_update": 6,
+  "train_split": "D_fit",
+  "manifests": {
+    "D_fit": "${PROBAL_DATA_ROOT}/manifests/set3/D_fit.jsonl",
+    "dev": "${PROBAL_DATA_ROOT}/manifests/set3/dev.jsonl",
+    "test": "${PROBAL_DATA_ROOT}/manifests/set3/test.jsonl"
+  },
+  "split_counts": {
+    "D_fit": 3217,
+    "dev": 596,
+    "test": 606
+  },
+  "tokens": "${PROBAL_DATA_ROOT}/manifests/set3/tokens.txt",
+  "nlsyms": "${PROBAL_DATA_ROOT}/manifests/set3/nlsyms.txt",
+  "group_map": "${PROBAL_DATA_ROOT}/manifests/set3/group_map.json",
+  "vocabulary_size": 947,
+  "manifest_version": "set3-v1-dedup"
+}

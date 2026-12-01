@@ -1,0 +1,6 @@
+[deu]
+[eng]
+[heb]
+[jpn]
+[rus]
+[spa]

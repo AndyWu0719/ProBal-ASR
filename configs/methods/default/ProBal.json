@@ -1,0 +1,7 @@
+{
+ "method": "S5",
+ "algorithm": "legacy",
+ "feedback_mode": "coupled",
+ "xi_lr": null,
+ "gamma": null
+}

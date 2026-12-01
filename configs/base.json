@@ -1,0 +1,30 @@
+{
+ "disk_reserve_bytes": 12884901888,
+ "eps": 1e-08,
+ "execution_audio_seconds": 50.2,
+ "grad_clip": null,
+ "gradient_bank_device": "gpu",
+ "initial_checkpoint": null,
+ "logical_audio_seconds": 50.2,
+ "logical_batches_per_update": 6,
+ "loss_divisor": 4.0,
+ "lr": null,
+ "lr_schedule": null,
+ "model_adam_betas": [
+  0.9,
+  0.999
+ ],
+ "model_adam_eps": 1e-08,
+ "parent_full_state": null,
+ "precision": "FP32",
+ "schedule": "piecewise_linear",
+ "start_step": 0,
+ "steps": 4000,
+ "version": "taslp_supplement_20261008_v1",
+ "weight_decay": null,
+ "xi_adam_betas": [
+  0.9,
+  0.999
+ ],
+ "xi_adam_eps": 1e-08
+}

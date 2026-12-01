@@ -1,0 +1,40 @@
+{
+  "name": "set2",
+  "source_revision": "3f855b3b3d148b5d9b7e77cc659e187c21019667",
+  "groups": [
+    {
+      "language": "eng",
+      "corpus": "LAD",
+      "directory_glob": "LAD/eng"
+    },
+    {
+      "language": "fas",
+      "corpus": "commonvoice",
+      "directory_glob": "commonvoice/fas"
+    },
+    {
+      "language": "hrv",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/hrv"
+    },
+    {
+      "language": "ita",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/ita"
+    },
+    {
+      "language": "slk",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/slk"
+    },
+    {
+      "language": "yue",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/yue"
+    }
+  ],
+  "logical_audio_seconds": 48.6,
+  "paper": "https://arxiv.org/html/2502.01777v3",
+  "membership": "official 1h train / 10min dev / 10min test",
+  "split_counts": null
+}

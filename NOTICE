@@ -1,0 +1,77 @@
+ProBal-ASR
+Copyright 2026 the ProBal-ASR authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+The license covers the code of this repository. It does not relicense third-party
+code, data or model weights, which keep their own licenses (listed below).
+
+--------------------------------------------------------------------------------
+1. Methods adapted from other work
+--------------------------------------------------------------------------------
+The following controllers and objectives are adapted and modified ports. They were
+adapted to this project's training pipeline (six language-corpus groups, CTC, SSL
+encoders, fixed-state measurement). Upstream license texts are in licenses/.
+Modules: the FAMO controller is FamoWeights (src/gaptune_stage04_weights.py) and the
+measurement protocols are update() in src/probel_stage10_feedback.py; CAGrad is solve_cagrad and
+cagrad_update in src/probal_competitive.py; MAFA is src/probel_stage10_mafa.py and
+src/probel_stage10_mafa_runtime.py; the CTC-DRO baseline is the Allocation class (method M2)
+in src/gaptune_pilot.py.
+
+  FAMO   https://github.com/Cranial-XIX/FAMO  (arXiv:2306.03792)
+         MIT License, Copyright (c) 2023 Bo Liu            licenses/FAMO-MIT.txt
+         The weight controller (softmax weights, log-loss feedback, Adam update of the
+         weight logits) follows the FAMO class with zero minimum losses. This project
+         applies it to six language-corpus groups, uses its own hyperparameters and
+         optimizer settings, and adds the measurement protocols (paired, deterministic,
+         averaged) in src/probel_stage10_feedback.py.
+  CAGrad https://github.com/Cranial-XIX/CAGrad
+         MIT License, Copyright (c) 2022 Bo Liu            licenses/CAGrad-MIT.txt
+         Port of nyuv2/utils.py at commit d3b9dd34394574733be343db5f34e5e3e83126ed to six
+         tasks with full shared gradients and an FP64 solver; see CAGRAD_REFERENCE in
+         src/probal_competitive.py for the list of changes.
+  CTC-DRO https://github.com/Bartelds/ctc-dro  (arXiv:2502.01777)
+         Apache License 2.0                                licenses/CTC-DRO-Apache-2.0.txt
+         The CTC-DRO baseline of the reported experiments (method M2) updates the group
+         weights in the Allocation class of src/gaptune_pilot.py: q <- q * exp(eta * s / (q + alpha)),
+         where s is the mean over the update's micro-batches of the group's summed CTC loss,
+         followed by normalization; each group's loss is scaled by q times the number of groups.
+         This is the smoothed update of the upstream class, re-implemented in this code base.
+         It was checked by reading both and against the group weights logged in the first four
+         updates of one reported run; no other numerical equivalence test was run.
+         third_party/espnet/espnet2/asr/dro_ctc.py is a modified version of ctc_dro.py from the
+         upstream repository (changes: additional constructor arguments reduction, accumulation,
+         agg, normalize_grad; a strict check of the group set; per-sample logging; an optional
+         per-batch update path; save/restore of the group weights; removal of the upstream
+         docstrings and comments). The reported runs do not use that file; it is kept because
+         the patched ESPnet imports it. The file itself carries no change notice; this entry
+         records the modifications.
+  MAFA   J. Xue, T. Zheng, J. Han, "Model-Agnostic Fast Adaptive Multi-Objective Balancing
+         Algorithm for Multilingual Automatic Speech Recognition Model Training",
+         Proc. Interspeech 2021, pp. 2546-2550, doi:10.21437/Interspeech.2021-355.
+         Implemented from the equations of the paper (src/probel_stage10_mafa.py);
+         no upstream code is used.
+
+--------------------------------------------------------------------------------
+2. Bundled third-party software (third_party/)
+--------------------------------------------------------------------------------
+  ESPnet training and scoring sources: Apache License 2.0. The nine modified
+  training files are supplied in vendor/patches. See vendor/sources.json for
+  pinned revisions and SHA-256 digests. The license is in vendor/ESPnet-LICENSE.
+  NIST SCTK is fetched at its pinned revision during dependency preparation.
+
+--------------------------------------------------------------------------------
+3. Data
+--------------------------------------------------------------------------------
+Audio and reference transcriptions are obtained locally from the source corpora.
+Split membership indexes refer to numbered lines in the pinned ML-SUPERB lists.
+Dataset and model licenses continue to apply.
+
+--------------------------------------------------------------------------------
+4. Model weights
+--------------------------------------------------------------------------------
+No weights are included and no trained checkpoints are distributed. The encoders are
+facebook/mms-300m (model card: CC-BY-NC-4.0, non-commercial) and
+facebook/wav2vec2-xls-r-300m (model card: Apache-2.0). The training data of every Set1 run
+includes VoxForge recordings (GPL). Whether the terms of these licenses extend to weights
+fine-tuned from the encoders on such data has not been determined; that is why the
+checkpoints are not published.

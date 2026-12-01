@@ -1,0 +1,37 @@
+{
+  "name": "set5",
+  "source_revision": "3f855b3b3d148b5d9b7e77cc659e187c21019667",
+  "logical_audio_seconds": 50.2,
+  "groups": [
+    {
+      "language": "deu",
+      "corpus": "voxforge",
+      "directory_glob": "voxforge/deu"
+    },
+    {
+      "language": "eng",
+      "corpus": "voxforge",
+      "directory_glob": "voxforge/eng"
+    },
+    {
+      "language": "heb",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/heb"
+    },
+    {
+      "language": "jpn",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/jpn"
+    },
+    {
+      "language": "rus",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/rus"
+    },
+    {
+      "language": "spa",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/spa"
+    }
+  ]
+}

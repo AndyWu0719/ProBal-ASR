@@ -1,0 +1,40 @@
+{
+  "name": "set4",
+  "source_revision": "3f855b3b3d148b5d9b7e77cc659e187c21019667",
+  "groups": [
+    {
+      "language": "mrj",
+      "corpus": "commonvoice",
+      "directory_glob": "commonvoice/mrj"
+    },
+    {
+      "language": "slv",
+      "corpus": "commonvoice",
+      "directory_glob": "commonvoice/slv"
+    },
+    {
+      "language": "snd",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/snd"
+    },
+    {
+      "language": "sot",
+      "corpus": "GOP",
+      "directory_glob": "googlei18n*/sot"
+    },
+    {
+      "language": "spa",
+      "corpus": "M-AILABS",
+      "directory_glob": "M-AILABS/spa"
+    },
+    {
+      "language": "urd",
+      "corpus": "fleurs",
+      "directory_glob": "fleurs/urd"
+    }
+  ],
+  "logical_audio_seconds": 47.9,
+  "paper": "https://arxiv.org/html/2502.01777v3",
+  "membership": "official 1h train / 10min dev / 10min test",
+  "split_counts": null
+}
